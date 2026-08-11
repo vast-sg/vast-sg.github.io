@@ -119,7 +119,7 @@ div.top {
 }
 
 .header-meta .confidential {
-  opacity: 0.5;
+  color: #CCCCCC;
   font-weight: 300;
   text-align: left;
   padding-left: 116px;
