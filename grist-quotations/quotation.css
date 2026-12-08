@@ -1,5 +1,7 @@
 body {
-  font-family: Geist Mono, monospace;
+  font-family:
+    Geist Mono,
+    monospace;
   font-size: 12px;
   max-width: 800px;
   margin: 0 auto;
@@ -149,7 +151,7 @@ div.summary .details {
 }
 
 div.summary::after {
-  content: '';
+  content: "";
   display: block;
   clear: both;
 }
@@ -209,7 +211,7 @@ div.print {
 }
 
 div.print a {
-  background: #C83200;
+  background: #c83200;
   display: block;
   font-size: 150%;
   color: white;
@@ -223,7 +225,7 @@ div.print a {
 }
 
 div.print a:hover {
-  background: #4682B4;
+  background: #4682b4;
 }
 
 .done {
@@ -326,6 +328,7 @@ div.column-name {
   display: grid;
   grid-template-columns: 1fr 232px;
   break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .terms-title {
@@ -344,6 +347,7 @@ div.column-name {
   gap: 4px;
   white-space: pre-wrap;
   break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .disclaimer,
@@ -352,6 +356,7 @@ div.column-name {
   display: grid;
   grid-template-columns: 1fr 232px;
   break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .disclaimer span,
@@ -377,4 +382,3 @@ div.column-name {
   position: relative;
   top: -5px;
 }
-
