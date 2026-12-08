@@ -198,11 +198,6 @@ div.paid {
   position: relative;
 }
 
-@media print {
-  div.print {
-    display: none;
-  }
-}
 
 div.print {
   position: fixed;
@@ -381,4 +376,49 @@ div.column-name {
 .signature-label {
   position: relative;
   top: -5px;
+}
+
+@media print {
+  div.print {
+    display: none;
+  }
+
+  /* Let long terms span pages, with breaks between numbered entries. */
+  .terms {
+    display: block;
+    padding-right: 240px;
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .terms-title {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .terms-list {
+    display: block;
+  }
+
+  .terms-list > li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .terms-list > li + li {
+    margin-top: 20px;
+  }
+
+  .terms-entry {
+    display: block;
+  }
+
+  .terms-name,
+  .terms-content {
+    display: block;
+  }
+
+  .terms-content {
+    margin-top: 4px;
+  }
 }
