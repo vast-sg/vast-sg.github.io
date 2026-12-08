@@ -401,7 +401,8 @@ div.column-name {
     display: block;
   }
 
-  .terms-list > li {
+  .terms-list > li,
+  table.items tr {
     break-inside: avoid;
     page-break-inside: avoid;
   }
