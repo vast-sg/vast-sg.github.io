@@ -385,7 +385,7 @@ div.column-name {
   /* Let long terms span pages, with breaks between numbered entries. */
   .terms {
     display: block;
-    padding-right: 240px;
+    /* padding-right: 240px; */
     /* break-inside: auto;
     page-break-inside: auto; */
     page-break-before: always;
