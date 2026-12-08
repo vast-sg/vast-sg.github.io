@@ -198,7 +198,6 @@ div.paid {
   position: relative;
 }
 
-
 div.print {
   position: fixed;
   left: 0;
@@ -387,8 +386,10 @@ div.column-name {
   .terms {
     display: block;
     padding-right: 240px;
-    break-inside: auto;
-    page-break-inside: auto;
+    /* break-inside: auto;
+    page-break-inside: auto; */
+    page-break-before: always;
+    break-before: page;
   }
 
   .terms-title {
